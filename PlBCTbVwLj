@@ -1,0 +1,25 @@
+```python
+import random
+
+variable_1 = random.randint(1, 10)
+variable_2 = random.uniform(1, 10)
+variable_3 = random.choice(['apple', 'banana', 'orange'])
+variable_4 = random.randrange(1, 10, 2)
+
+if variable_1 > variable_2:
+    print("Variable 1 is greater than Variable 2")
+else:
+    print("Variable 2 is greater than Variable 1")
+
+for i in range(variable_4):
+    print(f"Index {i}")
+
+my_list = [random.randint(1, 100) for _ in range(5)]
+print("Random list:", my_list)
+
+random.shuffle(my_list)
+print("Shuffled list:", my_list)
+
+result = sum(my_list)
+print("Sum of the list:", result)
+```
